@@ -42,7 +42,7 @@ export default function BookingForm() {
   if (done) return (
     <div className="glass" style={{ padding: 28 }}>
       <h3 style={{ fontSize: 26 }}>Request sent on WhatsApp</h3>
-      <p style={{ color: 'rgba(255,255,255,.82)', lineHeight: 1.6, margin: '12px 0 18px' }}>{done}. The clinic will confirm shortly. You will get an instant confirmation and a reminder before your visit.</p>
+      <p style={{ color: 'rgba(18,49,44,.8)', lineHeight: 1.6, margin: '12px 0 18px' }}>{done}. The clinic will confirm shortly. You will get an instant confirmation and a reminder before your visit.</p>
       <a className="pill jiggle-me" href={`https://wa.me/${PHONE}`} target="_blank" rel="noreferrer">Book on WhatsApp</a>
     </div>
   );
@@ -81,7 +81,7 @@ export default function BookingForm() {
         <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="10-digit mobile" inputMode="tel" /></div>
       {err && <p className="err">{err}</p>}
       <button className="pill jiggle-me" type="submit" style={{ justifyContent: 'center' }}>Book Appointment ↗</button>
-      <p style={{ color: 'rgba(255,255,255,.65)', fontSize: 13 }}>Opens WhatsApp with your booking details. Instant confirmation + reminder before your visit.</p>
+      <p style={{ color: 'rgba(18,49,44,.62)', fontSize: 13 }}>Opens WhatsApp with your booking details. Instant confirmation + reminder before your visit.</p>
     </form>
   );
 }

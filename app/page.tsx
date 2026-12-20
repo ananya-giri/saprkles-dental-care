@@ -12,7 +12,7 @@ export default function Page() {
           Smiles<br />start<br /><span className="shine-word">here.</span>
         </h1>
         <p>
-          Braces, implants and complete family dentistry in a calm copper-lit clinic.
+          Braces, implants and complete family dentistry in a calm bright white clinic.
           Book in under 30 seconds, get instant WhatsApp confirmation and a reminder
           before your visit.
         </p>
