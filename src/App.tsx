@@ -1047,8 +1047,6 @@ function Site({
                 </span>
                 <p className="text-xl font-extrabold uppercase leading-tight tracking-tight md:text-2xl">
                   Sparkles Dental Care
-                  <br />
-                  &amp; Implant Centre
                 </p>
               </div>
               <p className="mt-3 text-sm font-semibold text-teal-300">{CLINIC_INFO.tagline}</p>

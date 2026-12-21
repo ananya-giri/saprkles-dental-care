@@ -580,9 +580,7 @@ function CrmPipelineMockup() {
               <ToothIcon className="h-4 w-4" />
             </span>
             <span className="text-xs font-bold leading-tight">
-              Dr.
-              <br />
-              Sparkles
+              Sparkles Dental
             </span>
           </div>
           <nav className="hidden w-full space-y-1 text-xs font-medium md:block">
@@ -721,7 +719,7 @@ function WhatsAppMockup() {
               Reschedule
             </button>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Dr.+Sparkles+Dental+Clinic+Ahmedabad"
+              href="https://www.google.com/maps/search/?api=1&query=Sparkles+Dental+Care+Ahmedabad"
               target="_blank"
               rel="noreferrer"
               className="block w-full py-2 hover:bg-slate-50"
@@ -750,7 +748,7 @@ function WhatsAppMockup() {
             Tomorrow, 11:00 AM. See you at Sparkles Dental Care, Ahmedabad.
           </p>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Dr.+Sparkles+Dental+Clinic+Ahmedabad"
+            href="https://www.google.com/maps/search/?api=1&query=Sparkles+Dental+Care+Ahmedabad"
             target="_blank"
             rel="noreferrer"
             className="mt-2 flex items-center gap-1 rounded-lg bg-[#EFF7F8] px-2.5 py-1.5 text-[10px] font-bold text-[#1D7A8A]"
